@@ -9,7 +9,7 @@ import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
-        GameMap entities = new GameMap(10, 10);
+        GameMap entities = new GameMap(12, 12);
         MoveAllCreaturesAction moveAction = new MoveAllCreaturesAction();
         TurnInformationAction informationAction = new TurnInformationAction();
         EntitySpawnerAction entitySpawnerAction = new EntitySpawnerAction();
