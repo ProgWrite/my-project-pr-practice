@@ -9,12 +9,13 @@ import java.util.List;
 public class Main {
 
     public static void main(String[] args) {
-        GameMap entities = new GameMap(12, 12);
+        GameMap entities = new GameMap(11, 11);
         MoveAllCreaturesAction moveAction = new MoveAllCreaturesAction();
         TurnInformationAction informationAction = new TurnInformationAction();
         EntitySpawnerAction entitySpawnerAction = new EntitySpawnerAction();
         List<Actions> turnActions = List.of(moveAction, informationAction, entitySpawnerAction);
         Simulation creator = new Simulation(entities, turnActions);
         creator.simulateWorld();
+        System.out.println("lol");
     }
 }
